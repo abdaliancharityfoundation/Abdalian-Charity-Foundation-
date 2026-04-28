@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdalian Charity Foundation - Hands for Hope</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+header {
+    background: #0a7d5e;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav {
+    background: #064f3b;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+section {
+    padding: 40px;
+}
+.hero {
+    background: #e8f5f1;
+    text-align: center;
+}
+.btn {
+    background: #0a7d5e;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+}
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Abdalian Charity Foundation</h1>
+<p><strong>Hands for Hope</strong></p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#work">Our Work</a>
+<a href="#impact">Impact</a>
+<a href="#donate">Donate</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h2>Extending a helping hand to those in need</h2>
+<p>Supporting underprivileged families with food, financial aid, and emergency relief.</p>
+<a class="btn" href="#donate">Donate Now</a>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<p>Founded on 25 August 2025 by <strong>Syed Irfan Hussain</strong>, Abdalian Charity Foundation is a grassroots initiative helping underprivileged families with dignity and care.</p>
+<p><strong>Mission:</strong> Provide essential support and relief.</p>
+<p><strong>Vision:</strong> A world where no one lacks basic necessities.</p>
+</section>
+
+<section id="work">
+<h2>Our Work</h2>
+<ul>
+<li>Food Distribution (Flour, Rice, Daal, Ghee, Tea, Sugar)</li>
+<li>Financial Aid for widows</li>
+<li>Emergency Relief and medical support</li>
+</ul>
+</section>
+
+<section id="impact">
+<h2>Our Impact</h2>
+
+<h3>Project 1 (5 Sept 2025)</h3>
+<p>Total Cost: 34,000 PKR</p>
+<ul>
+<li>Food packages</li>
+<li>5,000 PKR to 1 widow</li>
+</ul>
+
+<h3>Project 2 (13 Jan 2026)</h3>
+<p>Total Cost: ~70,000 PKR</p>
+<ul>
+<li>Food packages</li>
+<li>10,000 PKR to 2 widows</li>
+<li>10,000 PKR emergency healthcare support</li>
+</ul>
+
+<p><strong>Project 3 is ongoing...</strong></p>
+</section>
+
+<section id="donate">
+<h2>Donate</h2>
+<p>Your donation makes a real difference.</p>
+<p><strong>Easypaisa:</strong> +923209384301</p>
+<p><strong>Account Name:</strong> Syed Irfan Hussain</p>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Phone/WhatsApp: +923209384301</p>
+<p>Email: abdaliancharityfoundation@gmail.com</p>
+<p>Locations: Islamabad & Parachinar</p>
+</section>
+
+<footer>
+<p>© 2026 Abdalian Charity Foundation - Hands for Hope</p>
+</footer>
+
+</body>
+</html>
